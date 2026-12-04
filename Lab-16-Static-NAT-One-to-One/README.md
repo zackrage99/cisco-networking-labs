@@ -8,7 +8,7 @@ Two internal hosts are assigned permanent one-to-one NAT mappings, allowing exte
 
 ## Network Topology
 
-![Static NAT Topology](Static-NAT-Topology.png)
+![Static NAT Topology](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-16-Static-NAT-One-to-One/topology.png)
 
 ## IP Addressing
 
@@ -52,7 +52,7 @@ ip nat inside source static 192.168.1.2 10.10.0.2
 
 The NAT translation table also displays dynamic ICMP entries generated during the ping testing.
 
-![NAT Translations](NAT-Translations.png)
+![NAT Translations](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-16-Static-NAT-One-to-One/NAT-Translations.png)
 
 ## 4. Connectivity Testing
 
@@ -60,7 +60,7 @@ From Server0 (`192.168.2.2`), I pinged the translated address of PC0 (`10.10.0.1
 
 The ping was successful, confirming that the router correctly translates the destination address and forwards the traffic to the internal host.
 
-![ICMP Ping Test](ICMP-Ping-Test.png)
+![ICMP Ping Test](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-16-Static-NAT-One-to-One/ICMP-Ping-Test.png)
 
 ## 5. Packet Inspection – Return ICMP Echo Reply
 
@@ -78,7 +78,7 @@ Using Packet Tracer's PDU inspection, I examined the return ICMP Echo Reply trav
 
 Router0 translates the destination IP address back to PC0's inside local address before forwarding the return packet.
 
-![NAT Return Packet Inspection](NAT-Return-Packet-Inspection.png)
+![NAT Return Packet Inspection](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-16-Static-NAT-One-to-One/NAT-Return-Packet-Inspection.png)
 
 ## 6. Verification Commands
 
