@@ -93,7 +93,7 @@ The following command displays NAT statistics, inside/outside interfaces, and dy
 show ip nat statistics
 ```
 
-![NAT Translations](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-17-Dynamic-NAT-PAT/topology.png)
+![NAT Translations](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-17-Dynamic-NAT-PAT/NAT-Translations.png)
 
 ### Observations
 
@@ -107,7 +107,7 @@ The translation table demonstrates both configurations:
 
 ### 1. PAT Using a NAT Pool — PC4
 
-![PAT Pool PDU](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-17-Dynamic-NAT-PAT/topology.png)
+![PAT Pool PDU](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-17-Dynamic-NAT-PAT/PAT-Pool-PDU.png)
 
 This capture examines the ICMP Echo Reply (Type 0) passing through Router2.
 
@@ -130,7 +130,7 @@ This capture examines the ICMP Echo Reply (Type 0) passing through Router2.
 
 ### 2. PAT Using an Exit Interface — PC6
 
-![Interface PAT PDU](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-17-Dynamic-NAT-PAT/topology.png)
+![Interface PAT PDU](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-17-Dynamic-NAT-PAT/PAT(pool)-PAT(interface).pkt)
 
 This capture examines the ICMP Echo Reply (Type 0) for PC6.
 
