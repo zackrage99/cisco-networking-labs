@@ -130,7 +130,7 @@ This capture examines the ICMP Echo Reply (Type 0) passing through Router2.
 
 ### 2. PAT Using an Exit Interface — PC6
 
-![Interface PAT PDU](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-17-Dynamic-NAT-PAT/PAT(pool)-PAT(interface).pkt)
+![Interface PAT PDU](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-17-Dynamic-NAT-PAT/PAT-Interface-PDU.png)
 
 This capture examines the ICMP Echo Reply (Type 0) for PC6.
 
