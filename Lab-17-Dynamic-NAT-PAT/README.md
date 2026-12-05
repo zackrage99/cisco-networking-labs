@@ -1,6 +1,6 @@
 # Dynamic NAT and PAT
 
-## 📌 Overview
+## Overview
 
 This lab demonstrates two different PAT (Port Address Translation) configurations using Cisco Packet Tracer:
 
@@ -9,9 +9,9 @@ This lab demonstrates two different PAT (Port Address Translation) configuration
 
 Both configurations allow multiple internal devices to share translated public-facing addresses through NAT overload.
 
-## 🌐 Network Topology
+## Network Topology
 
-![Network Topology](Topology.png)
+![Network Topology](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-17-Dynamic-NAT-PAT/topology.png)
 
 ### IP Addressing
 
@@ -26,7 +26,7 @@ Both configurations allow multiple internal devices to share translated public-f
 | PC6 | 192.168.2.1/24 |
 | PC7 | 192.168.2.2/24 |
 
-## ⚙️ NAT Configuration
+## NAT Configuration
 
 ### 1. Interface Configuration
 
@@ -79,7 +79,7 @@ ip nat inside source list 2 interface gigabitEthernet0/2 overload
 
 Instead of allocating addresses from a NAT pool, this configuration uses the IP address assigned to Gi0/2.
 
-## 🔍 Verification
+## Verification
 
 The following command displays NAT translation entries:
 
@@ -93,7 +93,7 @@ The following command displays NAT statistics, inside/outside interfaces, and dy
 show ip nat statistics
 ```
 
-![NAT Translations](NAT-Translations.png)
+![NAT Translations](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-17-Dynamic-NAT-PAT/topology.png)
 
 ### Observations
 
@@ -103,11 +103,11 @@ The translation table demonstrates both configurations:
 - Entries using `10.0.1.2` as the inside global address correspond to interface-based PAT.
 - Multiple ICMP translations are displayed with different identifiers, allowing multiple ICMP sessions to be tracked.
 
-## 📦 PDU Analysis
+## PDU Analysis
 
 ### 1. PAT Using a NAT Pool — PC4
 
-![PAT Pool PDU](PAT-Pool-PDU.png)
+![PAT Pool PDU](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-17-Dynamic-NAT-PAT/topology.png)
 
 This capture examines the ICMP Echo Reply (Type 0) passing through Router2.
 
@@ -130,7 +130,7 @@ This capture examines the ICMP Echo Reply (Type 0) passing through Router2.
 
 ### 2. PAT Using an Exit Interface — PC6
 
-![Interface PAT PDU](PAT-Interface-PDU.png)
+![Interface PAT PDU](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-17-Dynamic-NAT-PAT/topology.png)
 
 This capture examines the ICMP Echo Reply (Type 0) for PC6.
 
@@ -151,15 +151,3 @@ This capture examines the ICMP Echo Reply (Type 0) for PC6.
 - Router2 rewrites the Layer 2 MAC addresses for the outgoing frame.
 - The inside global address is the IP address of Gi0/2, demonstrating interface-based PAT.
 
-## 🎯 What I Practiced
-
-- Configuring NAT inside and outside interfaces.
-- Configuring PAT using a NAT pool.
-- Configuring PAT using an exit interface.
-- Using standard access lists to identify inside networks.
-- Enabling NAT overload.
-- Verifying translations using `show ip nat translations`.
-- Inspecting ICMP NAT translations and PDU details.
-- Understanding Layer 3 address translation and Layer 2 MAC rewriting.
-
-**File:** `dynamicNat-PAT.pkt`
