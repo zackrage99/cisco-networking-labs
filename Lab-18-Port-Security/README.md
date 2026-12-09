@@ -17,7 +17,7 @@ The purpose of this lab is to understand how port security controls which device
 
 The topology consists of two switches, one router, and multiple PCs connected to different access ports.
 
-![Network Topology](screenshots/01-port-security-topology.png)
+![Network Topology](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-18-Port-Security/topology.png)
 
 ---
 
@@ -218,7 +218,7 @@ I used the following command to inspect the port security configuration and stat
 show port-security
 ```
 
-![Switch0 Port Security](screenshots/02-switch0-port-security.png)
+![Switch0 Port Security](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-18-Port-Security/switch0-port-security.png)
 
 This screenshot demonstrates the port security configuration on Switch0, including the interfaces configured with static and sticky secure MAC addresses.
 
@@ -230,7 +230,7 @@ I used the same command on Switch1:
 show port-security
 ```
 
-![Switch1 Port Security](screenshots/03-switch1-port-security.png)
+![Switch1 Port Security](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-18-Port-Security/switch1-port-security.png)
 
 This verifies the dynamic secure MAC configurations and the different aging and violation settings.
 
@@ -244,7 +244,7 @@ I then attempted to ping `192.168.1.2` from PC7.
 
 The ping failed because PC7's MAC address was not authorized on the interface.
 
-![Unauthorized Device Ping Failed](screenshots/04-unauthorized-device-ping-failed.png)
+![Unauthorized Device Ping Failed](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-18-Port-Security/unauthorized-device-ping-failed.png)
 
 This demonstrates that port security prevents unauthorized devices from using the protected interface.
 
@@ -256,7 +256,7 @@ I attempted the ping again.
 
 This time, the ping succeeded because PC2's MAC address was already configured as a static secure MAC address on the interface.
 
-![Authorized Device Ping Successful](screenshots/05-authorized-device-ping-successful.png)
+![Authorized Device Ping Successful](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-18-Port-Security/authorized-device-ping-successful.png)
 
 This confirms that the switch allows authorized devices while blocking unauthorized devices.
 
