@@ -10,7 +10,7 @@ DHCP Snooping is also configured on the switch to protect the network against ro
 
 ## Network Topology
 
-![DHCP Relay and Snooping Topology](images/DHCP-Relay-Snooping-Topology.png)
+![DHCP Relay and Snooping Topology](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-19-DHCP-Relay-Snooping/DHCP-Relay-Snooping-Topology.png)
 
 ### IP Addressing
 
@@ -73,7 +73,7 @@ Enable the DHCP service and configure the DHCP pool:
 
 The DHCP server assigns addresses from the `192.168.1.0/24` network to clients.
 
-![DHCP Server Configuration](images/DHCP-Server-Configuration.png)
+![DHCP Server Configuration](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-19-DHCP-Relay-Snooping/DHCP-Server-Configuration.png)
 
 ## 3. Switch Configuration – DHCP Snooping
 
@@ -146,7 +146,7 @@ Use the following command to display the DHCP Snooping binding table:
 show ip dhcp snooping binding
 ```
 
-![DHCP Snooping Bindings](images/DHCP-Snooping-Bindings.png)
+![DHCP Snooping Bindings](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-19-DHCP-Relay-Snooping/show%20ip%20dhcp%20snooping%20binding.png)
 
 The output shows two dynamically learned DHCP bindings:
 
