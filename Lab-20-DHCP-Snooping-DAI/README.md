@@ -245,23 +245,23 @@ These commands helped verify DHCP Snooping, the binding database, DAI status, an
 
 ### 1. Complete Network Topology
 
-![Network Topology](Topology.png)
+![Network Topology](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-20-DHCP-Snooping-DAI/Topology.png)
 
 ### 2. Dynamic ARP Inspection Status – Switch 0
 
-![DAI Status SW0](DAI-Status-SW0.png)
+![DAI Status SW0](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-20-DHCP-Snooping-DAI/DAI-Status-SW0.png)
 
 ### 3. DHCP Snooping Binding Table – Switch 0
 
-![DHCP Snooping Bindings SW0](DHCP-Snooping-Bindings-SW0.png)
+![DHCP Snooping Bindings SW0](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-20-DHCP-Snooping-DAI/DHCP-Snooping-Bindings-SW0.png)
 
 ### 4. DHCP Snooping Status – Switch 0
 
-![DHCP Snooping Status SW0](DHCP-Snooping-Status-SW0.png)
+![DHCP Snooping Status SW0](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-20-DHCP-Snooping-DAI/DHCP-Snooping-Status-SW0.png)
 
 ### 5. DAI Interface Status – Switch 0
 
-![DAI Interfaces SW0](DAI-Interfaces-SW0.png)
+![DAI Interfaces SW0](https://github.com/zackrage99/cisco-networking-labs/blob/main/Lab-20-DHCP-Snooping-DAI/DAI-Interfaces-SW0.png)
 
 ## Conclusion
 
